@@ -1,0 +1,1 @@
+Orango deverá ser um aplicativo nativo androide, para resolução de cálculos matemáticos.
